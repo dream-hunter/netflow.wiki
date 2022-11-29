@@ -8,13 +8,13 @@
 
 3.1 Server pre-installation
 
-3.1.1. Ubuntu
+3.1.1 Ubuntu
 
-3.1.2. FreeBSD
+3.1.2 FreeBSD
 
-3.2. Netflow collector deployment
+3.2 Netflow collector deployment
 
-3.2.1. Ubuntu
+3.2.1 Ubuntu
 
 3.2.2 FreeBSD
 
