@@ -1,6 +1,6 @@
-### Table of content
+# Table of content
 
-[1 General description](https://github.com/dream-hunter/netflow/wiki/General-description)
+## [1 General description](https://github.com/dream-hunter/netflow/wiki/General-description)
 
 2 Deployment guide
 
