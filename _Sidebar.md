@@ -14,9 +14,9 @@
 
 3.2 [Netflow collector deployment](https://github.com/dream-hunter/netflow/wiki/collector)
 
-3.2.1 [Ubuntu](https://github.com/dream-hunter/netflow/wiki/analyzer#ubuntu)
+3.2.1 [Ubuntu](https://github.com/dream-hunter/netflow/wiki/collector#ubuntu)
 
-3.2.2 [FreeBSD](https://github.com/dream-hunter/netflow/wiki/analyzer#freebsd)
+3.2.2 [FreeBSD](https://github.com/dream-hunter/netflow/wiki/collector#freebsd)
 
 3.3 [Netflow analyzer deployment](https://github.com/dream-hunter/netflow/wiki/analyzer)
 
