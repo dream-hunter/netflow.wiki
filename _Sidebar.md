@@ -6,7 +6,7 @@
 
 3 [Installation](https://github.com/dream-hunter/netflow/wiki/Installation)
 
-3.1 Server pre-installation
+3.1 [Server pre-installation](https://github.com/dream-hunter/netflow/wiki/Server-pre-installation)
 
 3.1.1 Ubuntu
 
