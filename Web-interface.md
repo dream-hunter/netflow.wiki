@@ -1,5 +1,6 @@
 ## Ubuntu
-*If you going install web-interface to the same server where analyzer are installed, skip steps 2-3.*
+*If you are going to install web-interface on the same server where analyzer already installed, skip steps 2-3.*
+
 ### 1. Login as netflow user.
 
 ### 2. Install Netflow
@@ -32,7 +33,8 @@ user/user
 ```
 
 ## FreeBSD
-*If you going install web-interface to the same server where analyzer are installed, skip steps 2-3.*
+*If you are going to install web-interface on the same server where analyzer already installed, skip steps 2-3.*
+
 ### 1. Login as netflow user.
 
 ### 2. Install Netflow
