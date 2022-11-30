@@ -20,6 +20,8 @@ cd ~/netflow/netflow-collector/sql/ && psql -U netflow -W -a -f reinstall_collec
 ### 5. Configure and launch collector
 ```
 cd ~/netflow/netflow-collector && cp config.json.orig config.json
+```
+```
 /usr/bin/perl ./netflow-collector.pl
 ```
 
@@ -64,6 +66,8 @@ cd ~/netflow/netflow-collector/sql/ && psql -U postgres -a -f reinstall_collecto
 ### 5. Configure and launch collector
 ```
 cd ~/netflow/netflow-collector && cp config.json.orig config.json
+```
+```
 /usr/local/bin/perl ./netflow-collector.pl
 ```
 
