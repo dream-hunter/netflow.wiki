@@ -1,6 +1,6 @@
 ## 3.5.1 Cisco routers
 
-### Netflow v5
+### Cisco netflow v5
 ```
 !
 ip flow-cache timeout active 1
@@ -14,7 +14,7 @@ interface GigabitEthernet0/x
 !
 ```
 
-### Netflow v9
+### Cisco netflow v9
 ```
 !
 ip flow-cache timeout active 1
@@ -27,7 +27,7 @@ interface GigabitEthernet0/x
  ip flow egress
 !
 ```
-### Netflow v9 flexible
+### Cisco netflow v9 flexible
 ```
 !
 flow record ipv4flow
@@ -70,7 +70,7 @@ interface GigabitEthernet0/x
 ```
 *Note: This is the example with using sampling rate! Don't forget to apply same rate in the web-interface->v9templates tab!*
 
-## 3.5.2 Juniper SRX320/340/345:
+## 3.5.2 Juniper jflow v5
 ```
 set forwarding-options sampling input rate 100
 set forwarding-options sampling family inet output flow-server 10.10.10.10 port 9998
