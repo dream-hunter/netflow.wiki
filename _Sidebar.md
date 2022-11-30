@@ -30,9 +30,9 @@
 
 3.4.2 [FreeBSD](https://github.com/dream-hunter/netflow/wiki/web-interface#freebsd)
 
-3.5 Sensors configuration examples
+3.5 [Sensors configuration examples](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration)
 
-3.5.1 Cisco routers
+3.5.1 [Cisco routers](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration#cisco-routers)
 
 3.5.1.1 v5
 
