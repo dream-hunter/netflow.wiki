@@ -14,4 +14,7 @@ Netflow analyzer used for several purposes:
 It is not necessary to install database server on the same server with analyzer, but it's a quite good practices. Anyway if you have dedicated database server in your data center, it better use it instead of an extra installations.
 
 ### 4. Netflow web-interface installation;
-### 5. Routers(sensors) configuration.
+Web interfaces used to show data in human-readable form. In a simple way, it can be installed on the same server where the central database and analyzer are installed.
+
+### 5. Sensors configuration.
+Sensors means network devices that can send data by netflow protocol. For example cisco, juniper, mikrotik devices and even servers with installed netflow sensors software.
