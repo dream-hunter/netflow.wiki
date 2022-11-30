@@ -1,5 +1,3 @@
-![netflow-schema](https://user-images.githubusercontent.com/25764692/204842421-f292c9fb-72b9-4627-9a96-a5f71e133bd0.png)
-
 ## About
 
 The Netflow project used to gather netflow data from sensors such as Cisco routers. Also it used to store, and process data. The project includes collector, analyzer and web-interface (netflow-web).
@@ -15,3 +13,12 @@ The Netflow project used to gather netflow data from sensors such as Cisco route
 * working with netflow v5 and v9 - the most commonly used versions of netflow protocol;
 * processing data on fly;
 * storing data in PostgreSQL.
+
+## How it works
+
+![netflow-schema](https://user-images.githubusercontent.com/25764692/204842421-f292c9fb-72b9-4627-9a96-a5f71e133bd0.png)
+
+1. In networks, hosts exchange information through a router that generates statistics and sends it to the collector servers. The data is sent to the collector via the netflow protocol in binary form.
+Netflow version 5 has a fixed structure. Here it is enough to convert binary data into a convenient form.
+Netflow version 9 has a more complex structure. Before processing the data, it is necessary to obtain data about its structure - a template. After that, you can start converting binary data.
+Netflow data transfers via UDP, so there are no retransmits. Main point here get and store data as fast as it's possible.
