@@ -4,7 +4,7 @@
 
 2 [System requirements](https://github.com/dream-hunter/netflow/wiki/System-requirements)
 
-3 [Installation guide](https://github.com/dream-hunter/netflow/wiki/Installation-guide)
+3 [Installation](https://github.com/dream-hunter/netflow/wiki/Installation)
 
 3.1 Server pre-installation
 
