@@ -17,3 +17,9 @@
 3.2.1 Ubuntu
 
 3.2.2 FreeBSD
+
+3.2 Netflow analyzer deployment
+
+3.2.1 Ubuntu
+
+3.2.2 FreeBSD
