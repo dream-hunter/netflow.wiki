@@ -1,3 +1,5 @@
+![netflow-schema](https://user-images.githubusercontent.com/25764692/204842421-f292c9fb-72b9-4627-9a96-a5f71e133bd0.png)
+
 ## About
 
 The Netflow project used to gather netflow data from sensors such as Cisco routers. Also it used to store, and process data. The project includes collector, analyzer and web-interface (netflow-web).
@@ -8,8 +10,8 @@ The Netflow project used to gather netflow data from sensors such as Cisco route
 
 ## Features
 
-* separated collectors nodes;
-* multithreading;
-* working with netflow v5 and v9;
+* separated collectors nodes allows deployment of reliable and productive system;
+* multithreading gives more performance for the processing data;
+* working with netflow v5 and v9 - the most commonly used versions of netflow protocol;
 * processing data on fly;
-* storing data in PostgreSQL;
+* storing data in PostgreSQL.
