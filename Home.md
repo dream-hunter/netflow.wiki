@@ -1,5 +1,3 @@
-![table-of-content](https://user-images.githubusercontent.com/25764692/204846117-6ce1efd3-65ab-40c7-98b7-4221e5113778.png)
-
 ## Table of contents
 
 1 [Overview](https://github.com/dream-hunter/netflow/wiki/Overview)
