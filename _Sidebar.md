@@ -34,10 +34,10 @@
 
 3.5.1 [Cisco routers](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration#cisco-routers)
 
-3.5.1.1 v5
+3.5.1.1 [Cisco Netflow v5](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration#cisco-netflow-v5)
 
-3.5.1.2 v9
+3.5.1.2 [Cisco Netflow v9](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration#cisco-netflow-v9)
 
-3.5.1.3 v9 (flexible netflow)
+3.5.1.3 [Cisco Netflow v9 flexible](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration#cisco-netflow-v9-flexible)
 
-3.5.2 Juniper SRX
+3.5.2 [Juniper SRX jflow v5](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration#352-juniper-jflow-v5)
