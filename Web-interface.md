@@ -2,17 +2,19 @@
 
 ### 1. Login as superuser.
 
-### 2. Make a copy into www-root directory:
+### 2. Make sure that you installed Apache2 according to [step 3 pre-installation guide](https://github.com/dream-hunter/netflow/wiki/Server-pre-installation#3-install-required-software)
+
+### 3. Make a copy into www-root directory:
 ```
 sudo cp -R /home/netflow/netflow/netflow-web /var/www/html
 ```
 
-### 3. Create a copy of netflow web interface config file:
+### 4. Create a copy of netflow web interface config file:
 ```
 cd /var/www/html/netflow-web/php/ && cp config.php.orig config.php
 ```
 
-### 4. Check your dashboard in browser http://your.server.address/netflow-web/
+### 5. Check your dashboard in browser http://your.server.address/netflow-web/
 Default users/passwords:
 ```
 admin/admin
