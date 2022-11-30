@@ -26,4 +26,4 @@ Netflow version 9 has a more complex structure. Before processing the data, it i
 
 Netflow data transfers via UDP, so there are no retransmits. Main point here get and store data as fast as it's possible. That is why in distributed networks it is better to use collector nodes as close as possible to routing devices. Some types of routers can generate a lot of netflow traffic, so the administrator must take into account the load on the network and collector servers.
 
-After receiving the data, the analyzer takes them from the collector and converts them into the desired form for further display on the dashboard. In addition to converting binary data, the analyzer also forms and aggregates them.
+After receiving the data, the analyzer takes them from the collector and converts them into the desired form for further display on the dashboard. In addition to converting binary data, the analyzer also forms and aggregates it.
