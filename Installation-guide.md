@@ -8,8 +8,8 @@ The purpose of netflow collector is gathering binary data from network devices a
 
 ### 3. Netflow analyzer installation;
 Netflow analyzer used for several purposes:
-* It explores the data from collectors and performs it's store in unified database for the following display on web interface;
-* It synchronizes access configurations and templates data between main servers and collectors.
+* Explore the data from collectors and performs it's store in unified database for the following display on web interface;
+* Synchronize access configurations and templates data between main servers and collectors.
 
 It is not necessary to install database server on the same server with analyzer, but it's a quite good practices. Anyway if you have dedicated database server in your data center, it better use it instead of an extra installations.
 
