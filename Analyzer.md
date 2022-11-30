@@ -24,7 +24,11 @@ cd ~/netflow/netflow-collector/sql/ && psql -U netflow -W -a -f reinstall_dashbo
 ### 5. Try to launch analyzer:
 ```
 cd ~/netflow/netflow-collector/
+```
+```
 cp config.json.orig config.json
+```
+```
 /usr/bin/perl ./netflow-analyzer.pl
 ```
 If there is no error messages and it continue work press ctrl+c and start it as daemon:
@@ -64,13 +68,19 @@ cd ~/netflow/netflow-collector/sql/ && psql -U postgres -a -f dbinstall.sql
 ### 4. Create analyzer schema:
 ```
 cd ~/netflow/netflow-collector/sql/ && psql -U postgres -a -f reinstall_analyzer_schema.sql
+```
+```
 cd ~/netflow/netflow-collector/sql/ && psql -U postgres -a -f reinstall_dashboard_schema.sql
 ```
 
 ### 5. Try to launch analyzer:
 ```
 cd ~/netflow/netflow-collector/
+```
+```
 cp config.json.orig config.json
+```
+```
 /usr/local/bin/perl ./netflow-analyzer.pl
 ```
 If there is no error messages and it continue work press ctrl+c and start it as daemon:
