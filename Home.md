@@ -1,6 +1,6 @@
 ## Table of content
 
-1 [General description](https://github.com/dream-hunter/netflow/wiki/General-description)
+1 [Overview](https://github.com/dream-hunter/netflow/wiki/Overview)
 
 2 [System requirements](https://github.com/dream-hunter/netflow/wiki/System-requirements)
 
