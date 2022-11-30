@@ -1,4 +1,4 @@
-TOSS A COIN:
+**TOSS A COIN:**
 
 BTC 17kZJHjouZqLmMwntg2M6zzdEW3Jivx79o
 
