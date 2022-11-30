@@ -70,6 +70,8 @@ ServerName 10.10.10.10:80
 Enable Apache server and (re)start it.
 ```
 echo apache24_enable="YES" >> /etc/rc.conf
+```
+```
 /usr/local/etc/rc.d/apache24 restart
 ```
 
