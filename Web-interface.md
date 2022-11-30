@@ -23,7 +23,8 @@ user/user
 
 ### 1. Login as superuser.
 
-### 2. Configure and start Web-Server (make sure you installed it in step 3 the pre-installation guide). Edit file httpd.conf:
+### 2. Configure and start Web-Server
+Make sure that you installed it according to step 3 the pre-installation guide. Edit file httpd.conf:
 ```
 ee /usr/local/etc/apache24/httpd.conf
 ```
