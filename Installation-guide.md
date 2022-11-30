@@ -10,5 +10,5 @@ Netflow analyzer used for several purposes:
 * It synchronizes access configurations and templates data between main servers and collectors.
 
 It is not necessary to install database server on the same server with analyzer, but it's a quite good practices. Anyway if you have dedicated database server in your data center, it better use it instead of an extra installations.
-### Netflow web-interface installation;
-### Routers(sensors) configuration.
+### 4. Netflow web-interface installation;
+### 5. Routers(sensors) configuration.
