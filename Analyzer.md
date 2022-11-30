@@ -1,5 +1,5 @@
 ## Ubuntu
-*If you going to install analyzer on the same server where collector installed, skip steps 2-3.*
+*If you are going to install analyzer on the same server where collector already installed, skip steps 2-3.*
 
 ### 1. Login as netflow user.
 
@@ -47,7 +47,7 @@ netflow  1069    1 1068 1068    0 I     -   0:00.03 /usr/bin/perl ./netflow-anal
 ```
 
 ## FreeBSD
-*If you going to install analyzer on the same server where collector installed, skip steps 2-3.*
+*If you are going to install analyzer on the same server where collector already installed, skip steps 2-3.*
 
 ### 1. Login as netflow user.
 
