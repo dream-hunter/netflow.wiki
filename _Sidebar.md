@@ -26,6 +26,18 @@
 
 3.4 [Web interface](https://github.com/dream-hunter/netflow/wiki/web-interface)
 
-3.3.1 [Ubuntu](https://github.com/dream-hunter/netflow/wiki/web-interface#ubuntu)
+3.4.1 [Ubuntu](https://github.com/dream-hunter/netflow/wiki/web-interface#ubuntu)
 
-3.3.2 [FreeBSD](https://github.com/dream-hunter/netflow/wiki/web-interface#freebsd)
+3.4.2 [FreeBSD](https://github.com/dream-hunter/netflow/wiki/web-interface#freebsd)
+
+3.5 Sensors configuration examples
+
+3.5.1 Cisco routers
+
+3.5.1.1 v5
+
+3.5.1.2 v9
+
+3.5.1.3 v9 (flexible netflow)
+
+3.5.2 Juniper SRX
