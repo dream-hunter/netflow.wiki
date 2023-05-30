@@ -36,5 +36,14 @@ Enable required interfaces:
 
 ![interfaces_enable](https://github.com/dream-hunter/netflow/assets/25764692/147ca478-ce27-4ffb-8945-89b7f0ced879)
 
+#### 4. If you uses netflow version 0, open "v9 Templates" tab and activate required templates else v9 data won't be collected.
 
-If you configured netflow version 5 on your router device it should be enough to see data on "Raw data" tab:
+In case of using netflow v5 no action required on this page
+
+#### 5. Check "Dashboard" and "Statistics" tabs to make sure your database increases
+
+![statistics](https://github.com/dream-hunter/netflow/assets/25764692/de3b31a7-581f-4c99-8866-9c952474369f)
+
+#### 6. Open "Raw data" tab and try to get data.
+
+![data](https://github.com/dream-hunter/netflow/assets/25764692/5bc9e578-6dc3-4c62-b1f6-17255b562309)
