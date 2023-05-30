@@ -14,6 +14,8 @@
 
 3.4 [Web interface](https://github.com/dream-hunter/netflow/wiki/web-interface)
 
+3.4.1 [Web Interface quickstart](https://github.com/dream-hunter/netflow/wiki/Web-Interface-quickstart)
+
 3.5 [Sensors configuration examples](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration)
 
 3.5.1 [Cisco routers](https://github.com/dream-hunter/netflow/wiki/Sensors-configuration#cisco-routers)
