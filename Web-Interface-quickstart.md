@@ -36,7 +36,7 @@ Enable required interfaces:
 
 ![interfaces_enable](https://github.com/dream-hunter/netflow/assets/25764692/147ca478-ce27-4ffb-8945-89b7f0ced879)
 
-#### 4. If you uses netflow version 0, open "v9 Templates" tab and activate required templates else v9 data won't be collected.
+#### 4. If you uses netflow version 9, open "v9 Templates" tab and activate required templates else v9 data won't be collected.
 
 In case of using netflow v5 no action required on this page
 
