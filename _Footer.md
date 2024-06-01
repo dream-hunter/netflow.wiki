@@ -1,5 +1,3 @@
 **TOSS A COIN:**
 
-> BTC 17kZJHjouZqLmMwntg2M6zzdEW3Jivx79o
->
-> ETH 0xda1be63336b49e25201d2f406f01b1989f6146c1
+> BTC(segwit) bc1qf0s3h382w840ynr0n66cvvf2mx2u68rkdcug9z
