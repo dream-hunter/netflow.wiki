@@ -1,3 +1,3 @@
 **TOSS A COIN:**
 
-> BTC(segwit) 13jSSBQjNzYkGNsiZniXr7hYtW24DFQR8h
+> BTC 13jSSBQjNzYkGNsiZniXr7hYtW24DFQR8h
