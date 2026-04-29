@@ -155,6 +155,3 @@ mkdir /var/run/netflow
 ```
 chown -R netflow:netflow /var/run/netflow
 ```
-```
-echo "d     /run/netflow    0755 netflow netflow - -" > /etc/tmpfiles.d/netflow.conf
-```
